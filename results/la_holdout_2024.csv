@@ -1,0 +1,13 @@
+territory,territories,median_crashes_2020_2023,median_credibility,method,squared_error_2024,absolute_error_2024,crashes_2024
+ZIP code,300,7.0,0.852,one rate for the county,1947.0,501.5,723
+ZIP code,300,7.0,0.852,raw rate per territory,1044.8,379.6,723
+ZIP code,300,7.0,0.852,credibility-weighted rate,1019.8,377.1,723
+ZIP code,300,7.0,0.852,no exposure (equal per territory),2494.6,625.5,723
+H3 resolution 7,1154,1.0,0.615,one rate for the county,1261.1,672.8,723
+H3 resolution 7,1154,1.0,0.615,raw rate per territory,976.2,617.1,723
+H3 resolution 7,1154,1.0,0.615,credibility-weighted rate,953.1,603.3,723
+H3 resolution 7,1154,1.0,0.615,no exposure (equal per territory),1710.0,959.8,723
+H3 resolution 8,5165,0.0,0.455,one rate for the county,871.3,1114.4,717
+H3 resolution 8,5165,0.0,0.455,raw rate per territory,917.4,1061.6,717
+H3 resolution 8,5165,0.0,0.455,credibility-weighted rate,852.1,1072.8,717
+H3 resolution 8,5165,0.0,0.455,no exposure (equal per territory),911.5,1267.7,717
